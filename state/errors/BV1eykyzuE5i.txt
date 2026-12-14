@@ -1,0 +1,5 @@
+bvid: BV1eykyzuE5i
+title: BV1eykyzuE5i
+url: https://www.bilibili.com/video/BV1eykyzuE5i
+time: 2026-12-14 01:45:41
+error: CalledProcessError(1, ['yt-dlp', '--no-playlist', '-f', 'ba/bestaudio', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/BV1eykyzuE5i.%(ext)s', 'https://www.bilibili.com/video/BV1eykyzuE5i'])
