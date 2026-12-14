@@ -1,12 +1,12 @@
 {
   "status": "error",
-  "note": "CalledProcessError(1, ['yt-dlp', '--no-playlist', '-f', 'ba/bestaudio', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/BV1JaCtzTETY.%(ext)s', 'https://www.bilibili.com/video/BV1JaCtzTETY'])",
+  "note": "CalledProcessError(1, ['yt-dlp', '--no-playlist', '-f', 'ba/bestaudio', '-x', '--audio-format', 'mp3', '--audio-quality', '7', '-o', 'tmp_audio/BV1VSkZzVEzo.%(ext)s', 'https://www.bilibili.com/video/BV1VSkZzVEzo'])",
   "space_url": "https://space.bilibili.com/609377395/video",
   "queue_total": 30,
-  "queue_index": 1,
-  "updated_at": 1797212482,
-  "updated_at_readable": "2026-12-14 01:41:22",
-  "current_bvid": "BV1JaCtzTETY",
-  "current_title": "BV1JaCtzTETY",
-  "current_url": "https://www.bilibili.com/video/BV1JaCtzTETY"
+  "queue_index": 2,
+  "updated_at": 1797212566,
+  "updated_at_readable": "2026-12-14 01:42:46",
+  "current_bvid": "BV1VSkZzVEzo",
+  "current_title": "BV1VSkZzVEzo",
+  "current_url": "https://www.bilibili.com/video/BV1VSkZzVEzo"
 }
