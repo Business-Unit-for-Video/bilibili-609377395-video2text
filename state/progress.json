@@ -2,11 +2,11 @@
   "status": "finished",
   "note": "one video processed, no more pending",
   "space_url": "https://space.bilibili.com/609377395/video",
-  "queue_total": 32,
-  "queue_index": 32,
-  "updated_at": 1797388271,
-  "updated_at_readable": "2026-12-16 02:31:11",
-  "current_bvid": "BV1SaUNziE2H",
-  "current_title": "BV1SaUNziE2H",
-  "current_url": "https://www.bilibili.com/video/BV1SaUNziE2H"
+  "queue_total": 33,
+  "queue_index": 33,
+  "updated_at": 1797441464,
+  "updated_at_readable": "2026-12-16 17:17:44",
+  "current_bvid": "BV1EEm2zYEhD",
+  "current_title": "BV1EEm2zYEhD",
+  "current_url": "https://www.bilibili.com/video/BV1EEm2zYEhD"
 }
