@@ -1,12 +1,9 @@
 {
   "status": "finished",
-  "note": "one video processed, no more pending",
+  "note": "all items completed",
   "space_url": "https://space.bilibili.com/609377395/video",
   "queue_total": 33,
-  "queue_index": 33,
-  "updated_at": 1797441464,
-  "updated_at_readable": "2026-12-16 17:17:44",
-  "current_bvid": "BV1EEm2zYEhD",
-  "current_title": "BV1EEm2zYEhD",
-  "current_url": "https://www.bilibili.com/video/BV1EEm2zYEhD"
+  "queue_index": 28,
+  "updated_at": 1797465956,
+  "updated_at_readable": "2026-12-17 00:05:56"
 }
